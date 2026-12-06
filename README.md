@@ -10,7 +10,7 @@
 
 **English** | [繁體中文](README.zh_TW.md)
 
-# AquaRestore &nbsp; <a href="https://play.google.com/store/apps/details?id=com.aquarestore.app"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="60" align="absmiddle"></a> <a href="https://apps.apple.com/app/id6829494205"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="54" align="absmiddle"></a>
+# AquaRestore &nbsp; <a href="https://play.google.com/store/apps/details?id=com.aquarestore.app"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="60" align="absmiddle"></a> <a href="https://dcha.xyz/aqua-restore/app-store.html"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="54" align="absmiddle"></a>
 
 AquaRestore brings back the colors that water takes out of your underwater videos and photos. Pick a clip, and the
 app recommends a restoration you can fine-tune with a single slider, then export at the quality you choose. All
